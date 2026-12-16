@@ -1,0 +1,9 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_server_host": "127.0.0.1",
+  "dolt_server_port": 10812,
+  "dolt_database": "amp",
+  "project_id": "0ef79f2d-473d-4616-a05d-0a3bec93acb6"
+}
